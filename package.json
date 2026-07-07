@@ -1,0 +1,21 @@
+{
+  "name": "youtube-subtitle-downloader",
+  "version": "1.0.0",
+  "description": "Free YouTube subtitle downloader",
+  "main": "api/sub.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build completed'",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "keywords": [
+    "youtube",
+    "subtitle",
+    "downloader"
+  ],
+  "author": "",
+  "license": "MIT"
+}
